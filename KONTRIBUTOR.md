@@ -1,0 +1,3 @@
+# Kontributor
+
+- NUR AULIYAH ISMARANI (NIM: 105841122224)
